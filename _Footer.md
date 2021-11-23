@@ -1,1 +1,1 @@
-[Edellinen](https://github.com/ansakhar/internetshop/wiki/Yleist%C3%A4)Edellinen
+[Edellinen](https://github.com/ansakhar/internetshop/wiki/Yleist%C3%A4)
