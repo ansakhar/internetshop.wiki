@@ -11,3 +11,4 @@ Tämä on raportti TTC2080-TTK21KOHJ -opintojakson harjoitustyölle, käymään 
 * **Sovelluksen linkki**: https://safe-anchorage-33058.herokuapp.com/ 
 
 ***
+[Seuraava sivu ->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
