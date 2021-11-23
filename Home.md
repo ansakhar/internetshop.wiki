@@ -7,6 +7,7 @@ Tämä on raportti TTC2080-TTK21KOHJ -opintojakson harjoitustyölle, käymään 
 * **Tekijän nimi**: Sakharovskaya Anna
 * **Päivämäärä**: 30.11.2021
 * **Sovelluksen linkki**: https://safe-anchorage-33058.herokuapp.com/ 
+* **Videoesittelyn**: ...linkki
 
 ***
 [Seuraava sivu ->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
