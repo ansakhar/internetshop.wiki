@@ -1,1 +1,0 @@
-[Edellinen](https://github.com/ansakhar/internetshop/wiki/Yleist%C3%A4)
