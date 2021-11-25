@@ -1,10 +1,9 @@
 Kyseessä on Verkkokauppa fullstack-sovellus.
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+Käyttäjä voi:
+* rekisteröidy sivustolle,
+* lisää tuotteita ostoskoriin ja poista ostoskorista,
+* suodata tuotteet hinnan ja luokan mukaan.
 
 ***
 
