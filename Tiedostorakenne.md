@@ -4,11 +4,14 @@ verkkokauppa
 │   ├───carts.js
 │   ├───products.js
 │   └───users.js
-├───documents
 ├───models
-├───node_modules
+│   ├───cart.js
+│   ├───product.js
+│   └───user.js
 ├───public
 │   └───shop
+│       ├───verkkokauppa.css
+│       └───verkkokauppa.js
 ├───requests
 └───utils
 ```
