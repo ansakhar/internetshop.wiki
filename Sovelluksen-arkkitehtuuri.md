@@ -3,7 +3,7 @@
 3. Palvelin puolella käytetään Node.js- ja Express-teknologioita.
 4. Tieto on tallessa MongoDB-tietokannassa pilvipalvelussa.
 
-![Sovelluksen arkkitehtuuri](https://github.com/ansakhar/internetshop/blob/main/documents/01https://github.com/ansakhar/internetshop/blob/main/documents/01Sovelluksen_arkkitehtuuri.JPG)
+![Sovelluksen arkkitehtuuri](https://github.com/ansakhar/internetshop/blob/main/documents/01Sovelluksen_arkkitehtuuri.JPG)
 ***
 
 [ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
