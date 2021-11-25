@@ -6,5 +6,6 @@ Käyttäjä voi:
 * suodata tuotteet hinnan ja luokan mukaan.
 
 ***
-
+---------------------------------------------------------------------
 |[ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki)|
+---------------------------------------------------------------------
