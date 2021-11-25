@@ -5,5 +5,4 @@ Tietoa välitetään käyttöliittymän ja palvelimen välillä JSON-muodossa.
 
 ![Sovelluksen arkkitehtuuri](https://github.com/ansakhar/internetshop/blob/main/documents/01Sovelluksen_arkkitehtuuri.JPG)
 ***
-
 [ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
