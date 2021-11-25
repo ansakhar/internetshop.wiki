@@ -9,9 +9,11 @@ verkkokauppa
 │   ├───product.js
 │   └───user.js
 ├───public
-│   └───shop
-│       ├───verkkokauppa.css
-│       └───verkkokauppa.js
+│   ├───shop
+│   │   ├───verkkokauppa.css
+│   │   └───verkkokauppa.js
+│   ├───login.css
+│   └───login.js
 ├───requests
 └───utils
 ```
