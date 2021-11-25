@@ -7,7 +7,7 @@ Käyttäjä voi:
 
 Tietoja käyttäjistä ja heidän valitsemistaan ​​tuotteista on tallennettu MongoDB-tietokantaan.
 
-![image](file:///C:/Users/Anna_Sakharovskaya/jamk/FullStack/verkkokauppa2/01ProjektinKuvaus.JPG)
+![image](file:///C:/Users/Anna_Sakharovskaya/jamk/FullStack/verkkokauppa2/01ProjektinKuvaus.jpg)
 
 ***
 
