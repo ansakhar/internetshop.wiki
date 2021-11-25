@@ -12,4 +12,4 @@ Tämä on raportti TTC2080-TTK21KOHJ -opintojakson harjoitustyölle, käymään 
 
 
 ***
-[Seuraava sivu ->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
+[   ****->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
