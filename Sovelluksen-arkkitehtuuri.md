@@ -5,4 +5,4 @@
 
 ***
 
-[ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki)
+[ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
