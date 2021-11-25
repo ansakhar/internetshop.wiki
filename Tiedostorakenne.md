@@ -14,8 +14,8 @@ verkkokauppa
 │   │   └───verkkokauppa.js
 │   ├───login.css
 │   └───login.js
-├───requests
 └───utils
+    └───config.js
 ```
 
 ***
