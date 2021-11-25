@@ -10,6 +10,5 @@ Tämä on raportti TTC2080-TTK21KOHJ -opintojakson harjoitustyölle, käymään 
 * **Videoesittely**: ...linkki
 * [Sovelluksen lähdekoodit](https://github.com/ansakhar/internetshop)
 
-
 ***
 [Seuraava sivu ->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
