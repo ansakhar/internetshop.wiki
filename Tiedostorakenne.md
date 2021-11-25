@@ -1,5 +1,5 @@
 ```bash
-C:.
+verkkokauppa### 
 ├───controllers
 ├───documents
 ├───models
