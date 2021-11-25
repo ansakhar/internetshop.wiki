@@ -9,5 +9,5 @@ Tietoja käyttäjistä ja heidän valitsemistaan ​​tuotteista on tallennettu
 
 ***
 
-[ <- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki) | [Seuraava sivu ->](https://github.com/ansakhar/internetshop/wiki/Sovelluksen-arkkitehtuuri)
+[[ <- Edellinen sivu|wiki]] | [Seuraava sivu ->](https://github.com/ansakhar/internetshop/wiki/Sovelluksen-arkkitehtuuri)
 [[my internal link|internal-ref]]
