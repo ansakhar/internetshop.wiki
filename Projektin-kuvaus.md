@@ -5,7 +5,7 @@ Käyttäjä voi:
 * lisää tuotteita ostoskoriin ja poista ostoskorista,
 * suodata tuotteet hinnan ja luokan mukaan.
 
-Tietoja käyttäjistä ja valituista tuotteista on tallennettu MongoDB-tietokantaan.
+Tietoja käyttäjistä ja heidän valitsemistaan ​​tuotteista on tallennettu MongoDB-tietokantaan..
 
 ***
 
