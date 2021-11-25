@@ -1,6 +1,9 @@
 ```bash
-verkkokauppa### 
+verkkokauppa 
 ├───controllers
+│   ├───carts.js
+│   ├───products.js
+│   └───users.js
 ├───documents
 ├───models
 ├───node_modules
