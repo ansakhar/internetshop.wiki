@@ -14,7 +14,7 @@ verkkokauppa
 │   │   └───verkkokauppa.js
 │   ├───login.css
 │   └───login.js
-└───utils
+├───utils
 │     └───config.js
 ├───.gitignore
 ├───index.js
