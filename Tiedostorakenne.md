@@ -15,7 +15,13 @@ verkkokauppa
 │   ├───login.css
 │   └───login.js
 └───utils
-    └───config.js
+│     └───config.js
+├───.gitignore
+├───index.js
+├───login.html
+├───package-lock.json
+├───package.json
+└───verkkokauppa.html
 ```
 
 ***
