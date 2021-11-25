@@ -7,7 +7,7 @@ Käyttäjä voi:
 
 Tietoja käyttäjistä ja heidän valitsemistaan ​​tuotteista on tallennettu MongoDB-tietokantaan.
 
-![image](https://github.com/ansakhar/internetshop/blob/main/01ProjektinKuvaus.jpg)
+![image](https://github.com/ansakhar/internetshop/blob/main/documents/01ProjektinKuvaus.jpg)
 
 ***
 
