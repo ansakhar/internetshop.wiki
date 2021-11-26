@@ -23,7 +23,7 @@ verkkokauppa
 ├───package-lock.json
 └───package.json
 ```
-* index.js on Entry-Point koko sovellukselle.
+* index.js on Entry-Point koko sovellukselle
 * public-kansio pitää sisällään kaiken front-end koodin
 * controllers-kansio puolestaan pitää sisällään Express-reitit HTTP-pyyntöille poluilla/carts/...,  /products/..., /users/...
 ***
