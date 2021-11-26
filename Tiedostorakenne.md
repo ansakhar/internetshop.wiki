@@ -26,5 +26,6 @@ verkkokauppa
 * index.js on Entry-Point koko sovellukselle
 * public-kansio pitää sisällään kaiken front-end koodin
 * controllers-kansio puolestaan pitää sisällään Express-reitit HTTP-pyyntöille poluilla /carts/...,  /products/..., /users/...
+* moduls-kansio pitää sisällään Mongoose Scheemoja ja niiden käyttämää Cart, Product ja User -malleja
 ***
 [ <-- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki/Sovelluksen-arkkitehtuuri)
