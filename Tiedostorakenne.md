@@ -11,17 +11,17 @@ verkkokauppa
 ├───public
 │   ├───shop
 │   │   ├───verkkokauppa.css
+│   │   ├───verkkokauppa.html
 │   │   └───verkkokauppa.js
 │   ├───login.css
+│   ├───login.html
 │   └───login.js
 ├───utils
 │     └───config.js
 ├───.gitignore
 ├───index.js
-├───login.html
 ├───package-lock.json
-├───package.json
-└───verkkokauppa.html
+└───package.json
 ```
 
 ***
