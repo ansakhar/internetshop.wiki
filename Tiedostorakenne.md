@@ -1,3 +1,7 @@
+* _index.js_ on Entry-Point koko sovellukselle
+* _public-kansio_ pitää sisällään kaiken front-end koodin
+* _controllers-kansio_ puolestaan pitää sisällään Express-reitit HTTP-pyyntöille poluilla /carts/...,  /products/..., /users/...
+* _models-kansio_ pitää sisällään Mongoose-skeemat ja niiden käyttämät Cart, Product ja User -mallit
 ```bash
 verkkokauppa 
 ├───controllers
@@ -23,9 +27,5 @@ verkkokauppa
 ├───package-lock.json
 └───package.json
 ```
-* _index.js_ on Entry-Point koko sovellukselle
-* _public-kansio_ pitää sisällään kaiken front-end koodin
-* _controllers-kansio_ puolestaan pitää sisällään Express-reitit HTTP-pyyntöille poluilla /carts/...,  /products/..., /users/...
-* _models-kansio_ pitää sisällään Mongoose-skeemat ja niiden käyttämät Cart, Product ja User -mallit
 ***
 [ <-- Edellinen sivu](https://github.com/ansakhar/internetshop/wiki/Sovelluksen-arkkitehtuuri)
