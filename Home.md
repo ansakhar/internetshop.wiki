@@ -11,4 +11,4 @@ Tämä on raportti TTC2080-TTK21KOHJ -opintojakson harjoitustyölle, käymään 
 * [Sovelluksen lähdekoodit](https://github.com/ansakhar/internetshop)
 
 ***
-[Seuraava sivu -->]( https://github.com/ansakhar/internetshop/wiki/Projektin-kuvaus)
+[Seuraava sivu -->]( https://github.com/ansakhar/internetshop/wiki/01.-Projektin-kuvaus)
